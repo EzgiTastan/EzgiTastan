@@ -32,6 +32,7 @@ Ceph · MAAS · NetBox · libvirt / KVM
 
 - **[bpftime: GB300 and CUDA 13 support](https://github.com/eunomia-bpf/bpftime/pull/647)** — NVIDIA GB300 (`sm_103`) and CUDA 13 support, plus a config rename across 36 files of the userspace eBPF runtime
 - [OpenTelemetry OBI](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/3814) — fixed per-thread CUDA launch tracing; an H200 test went from detecting 0 of 3,010 launches to all 3,010, while normal builds remained unchanged
+- [NVIDIA/NVSentinel](https://github.com/NVIDIA/NVSentinel/pull/2717) — Verda Cloud provider for the janitor, so NVSentinel can restart the VM of a faulty GPU node and wait for a new boot
 - [bmc-toolbox/bmclib](https://github.com/bmc-toolbox/bmclib/pull/480) — Compal provider for NVIDIA HGX B300 BMCs: power state, power set and boot device, picking the right Redfish system when the BMC lists the host and the HGX baseboard separately; plus Compal vendor recognition in [bmc-toolbox/common](https://github.com/bmc-toolbox/common/pull/29)
 - [stmcginnis/gofish](https://github.com/stmcginnis/gofish/pull/584) — exposes the BIOS attribute apply times the BMC reports, without added defaults
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi/pull/19496) — Verda Inference as a built-in model provider in the coding agent's catalog
