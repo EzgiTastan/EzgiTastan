@@ -26,6 +26,7 @@ Ceph · MAAS · NetBox · libvirt / KVM
 - Performance-regression detection for GPU fleets
 - NVLink and NVSwitch fault isolation
 - eBPF for GPU observability
+- Automated GPU node remediation over BMC and Redfish (NVSentinel, bmclib)
 
 ## Merged upstream
 
